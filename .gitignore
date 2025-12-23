@@ -1,0 +1,21 @@
+# 虚拟环境与缓存
+venv/
+__pycache__/
+*.pyc
+.cache/
+.huggingface/
+
+# 开发工具文件
+.vscode/
+.idea/
+.DS_Store
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 如需忽略模型文件可自行取消注释
+# model_ASR/
+# silero_vad.onnx
+# sherpa-onnx-paraformer-zh-2023-09-14/
+

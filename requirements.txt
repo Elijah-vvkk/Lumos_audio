@@ -1,0 +1,10 @@
+# 核心依赖（最小可运行集）
+numpy>=1.24
+pyaudio
+sherpa-onnx
+sentence-transformers
+torch>=2.6
+openai
+
+# 可选：如需下载/解压模型或工具脚本可按需添加
+
